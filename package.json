@@ -1,0 +1,19 @@
+{
+  "name": "safe-berlin-navigator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Vercel-ready safety-aware Berlin navigation app.",
+  "scripts": {
+    "dev": "php -S 127.0.0.1:4173",
+    "start": "php -S 127.0.0.1:4173",
+    "vercel-build": "node -e \"console.log('Static app ready for Vercel')\""
+  },
+  "keywords": [
+    "berlin",
+    "navigation",
+    "safety",
+    "vercel",
+    "maps"
+  ],
+  "license": "MIT"
+}
